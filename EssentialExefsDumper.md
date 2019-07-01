@@ -1,1 +1,1 @@
-It's really self-explanatory. It's a script that dumps your essential.exefs. However, v2 will do much more than that. Look forward to it!
+It's really self-explanatory. It's a script that dumps your essential.exefs.
