@@ -1,0 +1,1 @@
+It's self-explanatory. You'll need a copy of Super Mario Bros Deluxe's GBC VC release on the 3DS for the script to work. It copies agb.bin to gm9/out/bios.
