@@ -1,3 +1,5 @@
+(I couldn't get NO$GBA going for this, so I'm gonna use my phone for the DSi segments.)
+
 Part 1: The Required Junk
 
 First, we're gonna need this program for Windows that we will use to decrypt the DSiWare.
@@ -12,4 +14,10 @@ And finally, you'll need a DSi and SD card. The max size for SD cards is 32GB ac
 
 Step 2: Dumpin' time!
 
-Let's start 
+Let's start by grabbing some of the DSiWare we want. We'll start by going into System Settings.
+
+I'm going to use Flipnote Studio as an example. I'll also show you how to get PictoChat later.
+
+
+Navigate to Data Management, 
+
