@@ -19,5 +19,23 @@ Let's start by grabbing some of the DSiWare we want. We'll start by going into S
 I'm going to use Flipnote Studio as an example. I'll also show you how to get PictoChat later.
 
 
-Navigate to Data Management, 
+Navigate to Data Management, and copy the DSiWare you want onto the SD card.
 
+
+For PictoChat, it gets a bit more complicated. We'll need a modded DSi with hiyaCFW and Unlaunch.
+If you want to mod your DSi first, use dsi.cfw.guide.
+After modding, download TMFH and put it on the root of your SD card.
+
+https://gbatemp.net/threads/release-dsi-title-manager-for-hiyacfw.518053/
+
+Now, boot Unlaunch and find an entry called TMFH and load it.
+
+
+
+You should be brought to this screen. Go to Titles, then whatever system title you like. Press A, then Backup. Keep in mind some system software won't actually show up on the home menu without some hex editing. 
+
+
+
+
+
+Step 3: Decryption
