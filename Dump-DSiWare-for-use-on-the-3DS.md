@@ -19,6 +19,7 @@ Navigate to Data Management, and copy the DSiWare you want onto the SD card.
 
 
 Step 3: Decryption
+
 Get out the DSiWare Decryptor we got at the beginning of the guide, and insert your SD card into the computer.
 On the SD, navigate to private\ds\title. In there, you should have a .bin file for every DSiWare you copied to the SD card.
 ![](https://github.com/win9x-se/repo9x/blob/master/Annotation%202019-07-03%20154414.png)
@@ -29,6 +30,7 @@ Now, open a separate window with the dsi_srl_extract.exe file, and drag your .bi
 
 
 Step 4: GM9 Time
+
 Put the converted .nds file onto the root of your 3DS' SD card, and boot GodMode9.
 In GM9, select the .nds file, then NDS image options, then Build CIA from file.
 
