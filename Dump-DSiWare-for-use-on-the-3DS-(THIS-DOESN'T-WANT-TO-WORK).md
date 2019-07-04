@@ -1,3 +1,5 @@
+(THIS GUIDE NEEDS TO BE FIXED, DAMMIT)
+
 (I couldn't get NO$GBA going for this, so I'm gonna use my phone for the DSi segments.)
 
 Part 1: The Required Junk
